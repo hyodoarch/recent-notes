@@ -1,5 +1,13 @@
 # @quartz-community/recent-notes
 
+> **移転のお知らせ / Development has moved**
+>
+> [recent-notes の開発・保守先](https://github.com/hyodoarch/Quartz5Plugins/tree/main/plugins/recent-notes) ・ [導入方法と設定例](https://github.com/hyodoarch/Quartz5Plugins/blob/main/docs/plugins/recent-notes.md)
+>
+> 今後の更新は [hyodoarch/Quartz5Plugins](https://github.com/hyodoarch/Quartz5Plugins) で行います。既存の設定は表示位置やオプションを残し、取得元を変更してください。以下は移転前の記録です。
+>
+> For updates, use the plugin linked above. This repository preserves the earlier code and history.
+
 Displays a list of recently modified or created notes.
 
 ## Installation
